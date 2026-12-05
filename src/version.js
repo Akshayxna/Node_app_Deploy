@@ -13,7 +13,7 @@
 //  Your change will appear on the deployed app at:  GET /
 // ------------------------------------------------------------
 
-const RELEASE_NAME = 'Node-CI/CD';        // <-- CHANGE ME
+const RELEASE_NAME = 'Node-App-Deploy';        // <-- CHANGE ME
 const BUILD_MESSAGE = 'Welcome to node.js pipeline!';  // <-- CHANGE ME
 
 // ------------------------------------------------------------
