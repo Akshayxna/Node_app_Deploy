@@ -14,7 +14,7 @@ app.get('/health', (req, res) => {
 // Simple home route showing which environment/version is running
 app.get('/', (req, res) => {
   res.status(200).json({
-    message: greet('DevOps student'),
+    message: greet('Akshay Krishna'),
     // These two come from src/version.js — the file students edit
     releaseName: RELEASE_NAME,
     buildMessage: BUILD_MESSAGE,
