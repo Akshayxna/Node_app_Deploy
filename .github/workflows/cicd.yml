@@ -80,7 +80,7 @@ jobs:
           if ! command -v trivy &> /dev/null; then
             curl -sfL https://raw.githubusercontent.com/aquasecurity/trivy/main/contrib/install.sh | sudo sh -s -- -b /usr/local/bin
           fi
-          trivy fs --scanners vuln --severity HIGH,CRITICAL --exit-code 1 --ignore-unfixed 
+          trivy fs --scanners vuln --severity HIGH,CRITICAL --exit-code 1 --ignore-unfixed .
 
           
 
